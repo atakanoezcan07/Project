@@ -1,0 +1,4 @@
+datapoint_id,property_id,property_label,numeric_value,quantity_kind,unit,normalized_to
+_:N31b6dd47bf864dfa9a33a291d3d6db45,https://w3id.org/h2kg/hydrogen-ontology#DoubleLayerCapacitance,Double Layer Capacitance,,http://qudt.org/vocab/quantitykind/Capacitance,http://qudt.org/vocab/unit/FARAD-PER-CentiM2,
+_:N5fb3446dd06a4865a938b4094ad124bf,https://w3id.org/h2kg/hydrogen-ontology#ElectrochemicallyActiveSurfaceArea,Electrochemically Active Surface Area,,http://qudt.org/vocab/quantitykind/AreaPerMass,http://qudt.org/vocab/unit/M2-PER-GM,https://w3id.org/h2kg/hydrogen-ontology#CatalystMass
+_:N97ea5792eb854e128318bbd6e83e81be,https://w3id.org/h2kg/hydrogen-ontology#Overpotential,Overpotential,,http://qudt.org/vocab/quantitykind/ElectricPotential,http://qudt.org/vocab/unit/MilliV,

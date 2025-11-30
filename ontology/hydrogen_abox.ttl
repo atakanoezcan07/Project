@@ -1,0 +1,313 @@
+@prefix base: <https://w3id.org/h2kg/hydrogen-ontology#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix quantitykind: <http://qudt.org/vocab/quantitykind/> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/h2kg/hydrogen-ontology> a owl:Ontology ;
+    owl:versionInfo "Generated on 2025-11-24 10:19:12" .
+
+base:AgAgCl a base:ReferenceElectrode ;
+    rdfs:label "Ag/AgCl"@en .
+
+base:Agent a owl:Class ;
+    rdfs:subClassOf prov:Agent .
+
+base:ElectrochemicalImpedanceSpectroscopy a base:Measurement ;
+    skos:prefLabel "Electrochemical Impedance Spectroscopy"@en ;
+    base:hasParameter base:ScanRate ;
+    base:measures base:CurrentDensity ;
+    base:usesInstrument base:ElectrochemicalWorkstation .
+
+base:Manufacturing a owl:Class ;
+    rdfs:subClassOf base:Process .
+
+base:Matter a owl:Class .
+
+base:Metadata a owl:Class .
+
+base:SHE a base:ReferenceElectrode ;
+    rdfs:label "SHE"@en .
+
+base:Unit a owl:Class .
+
+base:atCurrentDensity a owl:ObjectProperty ;
+    rdfs:label "atCurrentDensity"@en ;
+    rdfs:domain base:DataPoint ;
+    rdfs:range qudt:QuantityValue .
+
+base:fromMeasurement a owl:ObjectProperty ;
+    rdfs:label "fromMeasurement"@en ;
+    rdfs:domain base:DataPoint ;
+    rdfs:range base:Measurement .
+
+base:hasIdentifier a owl:DatatypeProperty ;
+    rdfs:label "hasIdentifier"@en ;
+    rdfs:range rdfs:Literal .
+
+base:hasInputData a owl:ObjectProperty ;
+    rdfs:label "hasInputData"@en ;
+    rdfs:subPropertyOf prov:used .
+
+base:hasInputMaterial a owl:ObjectProperty ;
+    rdfs:label "hasInputMaterial"@en ;
+    rdfs:subPropertyOf prov:used .
+
+base:hasName a owl:DatatypeProperty ;
+    rdfs:label "hasName"@en ;
+    rdfs:range rdfs:Literal .
+
+base:hasOutputData a owl:ObjectProperty ;
+    rdfs:label "hasOutputData"@en ;
+    owl:inverseOf prov:wasGeneratedBy .
+
+base:hasOutputMaterial a owl:ObjectProperty ;
+    rdfs:label "hasOutputMaterial"@en ;
+    owl:inverseOf prov:wasGeneratedBy .
+
+base:hasParameter a owl:ObjectProperty ;
+    rdfs:label "hasParameter"@en .
+
+base:hasProperty a owl:ObjectProperty ;
+    rdfs:label "hasProperty"@en .
+
+base:hasQuantityValue a owl:ObjectProperty ;
+    rdfs:label "hasQuantityValue"@en .
+
+base:influences a owl:ObjectProperty ;
+    rdfs:label "influences"@en .
+
+base:isPartOf a owl:ObjectProperty ;
+    rdfs:label "isPartOf"@en ;
+    owl:inverseOf base:hasPart .
+
+base:isSubProcessOf a owl:ObjectProperty ;
+    rdfs:label "isSubProcessOf"@en ;
+    owl:inverseOf base:hasSubProcess .
+
+base:measures a owl:ObjectProperty ;
+    rdfs:label "measures"@en .
+
+base:normalizedTo a owl:ObjectProperty ;
+    rdfs:label "normalizedTo"@en ;
+    rdfs:range base:NormalizationBasis .
+
+base:ofProperty a owl:ObjectProperty ;
+    rdfs:label "ofProperty"@en ;
+    rdfs:domain base:DataPoint ;
+    rdfs:range base:Property .
+
+base:referenceElectrode a owl:ObjectProperty ;
+    rdfs:label "referenceElectrode"@en ;
+    rdfs:range base:ReferenceElectrode .
+
+base:usesInstrument a owl:ObjectProperty ;
+    rdfs:label "usesInstrument"@en .
+
+base:Data a owl:Class ;
+    rdfs:subClassOf prov:Entity .
+
+base:ECSAByDoubleLayerCapacitance a base:Measurement ;
+    skos:prefLabel "ECSABy Double Layer Capacitance"@en ;
+    base:hasOutputData base:ExperimentDataset ;
+    base:hasParameter base:ElectrolyteConcentration,
+        base:ElectrolyteType,
+        base:PotentialWindow,
+        base:ReferenceScale,
+        base:ScanRate,
+        base:Temperature ;
+    base:measures base:DoubleLayerCapacitance,
+        base:ElectrochemicallyActiveSurfaceArea ;
+    base:usesInstrument base:ElectrochemicalWorkstation .
+
+base:IRCompensationFraction a base:Parameter ;
+    skos:prefLabel "IRCompensation Fraction"@en ;
+    base:hasQuantityValue [ a qudt:QuantityValue ;
+            qudt:quantityKind quantitykind:Dimensionless ;
+            qudt:unit unit:PERCENT ] .
+
+base:Instrument a owl:Class ;
+    rdfs:subClassOf prov:Entity .
+
+base:LinearSweepVoltammetry a base:Measurement ;
+    skos:prefLabel "Linear Sweep Voltammetry"@en ;
+    base:hasOutputData base:ExperimentDataset ;
+    base:hasParameter base:ElectrolyteConcentration,
+        base:ElectrolyteType,
+        base:IRCompensationFraction,
+        base:PotentialWindow,
+        base:ReferenceScale,
+        base:RotationRate,
+        base:ScanRate,
+        base:Temperature ;
+    base:measures base:CurrentDensity,
+        base:OnsetPotential,
+        base:Overpotential,
+        base:TafelSlope ;
+    base:usesInstrument base:ElectrochemicalWorkstation .
+
+base:OnsetPotential a base:Property ;
+    skos:prefLabel "Onset Potential"@en ;
+    base:hasQuantityValue [ a qudt:QuantityValue ;
+            qudt:quantityKind quantitykind:ElectricPotential ;
+            qudt:unit unit:MilliV ] ;
+    base:referenceElectrode base:RHE .
+
+base:PolarizationCurve a base:Measurement ;
+    skos:prefLabel "Polarization Curve"@en ;
+    base:hasOutputData base:ExperimentDataset ;
+    base:hasParameter base:ScanRate ;
+    base:measures base:CurrentDensity ;
+    base:usesInstrument base:ElectrochemicalWorkstation .
+
+base:RotationRate a base:Parameter ;
+    skos:prefLabel "Rotation Rate"@en ;
+    base:hasQuantityValue [ a qudt:QuantityValue ;
+            qudt:quantityKind quantitykind:Frequency ;
+            qudt:unit unit:REV-PER-MIN ] .
+
+base:TafelSlope a base:Property ;
+    skos:prefLabel "Tafel Slope"@en ;
+    base:hasQuantityValue [ a qudt:QuantityValue ;
+            qudt:quantityKind quantitykind:ElectricPotential ;
+            qudt:unit unit:MilliV ] .
+
+base:hasPart a owl:ObjectProperty ;
+    rdfs:label "hasPart"@en .
+
+base:hasSubProcess a owl:ObjectProperty ;
+    rdfs:label "hasSubProcess"@en .
+
+base:CatalystMass a base:NormalizationBasis ;
+    rdfs:label "Catalyst Mass"@en .
+
+base:DoubleLayerCapacitance a base:Property ;
+    skos:prefLabel "Double Layer Capacitance"@en ;
+    base:hasQuantityValue [ a qudt:QuantityValue ;
+            qudt:quantityKind quantitykind:Capacitance ;
+            qudt:unit unit:FARAD-PER-CentiM2 ] ;
+    base:normalizedTo base:GeometricArea .
+
+base:ElectrochemicallyActiveSurfaceArea a base:Property ;
+    skos:prefLabel "Electrochemically Active Surface Area"@en ;
+    base:hasQuantityValue [ a qudt:QuantityValue ;
+            qudt:quantityKind quantitykind:AreaPerMass ;
+            qudt:unit unit:M2-PER-GM ] ;
+    base:normalizedTo base:CatalystMass .
+
+base:ElectrolyteConcentration a base:Parameter ;
+    skos:prefLabel "Electrolyte Concentration"@en ;
+    base:hasQuantityValue [ a qudt:QuantityValue ;
+            qudt:numericValue 5e-01 ;
+            qudt:quantityKind quantitykind:AmountOfSubstanceConcentration ;
+            qudt:unit unit:MOL-PER-L ] .
+
+base:ElectrolyteType a base:Parameter ;
+    skos:prefLabel "Electrolyte Type"@en ;
+    base:hasQuantityValue [ a qudt:QuantityValue ;
+            qudt:unit unit:UNITLESS ] .
+
+base:GeometricArea a base:NormalizationBasis ;
+    rdfs:label "Geometric Area"@en .
+
+base:Overpotential a base:Property ;
+    skos:prefLabel "Overpotential"@en ;
+    base:hasQuantityValue [ a qudt:QuantityValue ;
+            qudt:quantityKind quantitykind:ElectricPotential ;
+            qudt:unit unit:MilliV ] ;
+    base:referenceElectrode base:RHE .
+
+base:PotentialWindow a base:Parameter ;
+    skos:prefLabel "Potential Window"@en ;
+    base:hasQuantityValue [ a qudt:QuantityValue ;
+            qudt:quantityKind quantitykind:ElectricPotential ;
+            qudt:unit unit:V ] .
+
+base:Process a owl:Class ;
+    rdfs:subClassOf prov:Activity .
+
+base:ReferenceScale a base:Parameter ;
+    skos:prefLabel "Reference Scale"@en ;
+    base:hasQuantityValue [ a qudt:QuantityValue ;
+            qudt:unit unit:UNITLESS ] ;
+    base:referenceElectrode base:RHE .
+
+base:Temperature a base:Parameter ;
+    skos:prefLabel "Temperature"@en ;
+    base:hasQuantityValue [ a qudt:QuantityValue ;
+            qudt:numericValue 2.9815e+02 ;
+            qudt:quantityKind quantitykind:ThermodynamicTemperature ;
+            qudt:unit unit:K ] .
+
+base:CurrentDensity a base:Property ;
+    skos:prefLabel "Current Density"@en ;
+    base:hasQuantityValue [ a qudt:QuantityValue ;
+            qudt:quantityKind quantitykind:ElectricCurrentDensity ;
+            qudt:unit unit:MilliA-PER-CentiM2 ] ;
+    base:normalizedTo base:GeometricArea .
+
+base:ExperimentDataset a base:Data ;
+    dcterms:creator "Electrochemistry Research Group" ;
+    dcterms:format "CSV" ;
+    dcterms:issued "2025-11-24"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Hydrogen Experiment Dataset" ;
+    skos:prefLabel "Experiment Dataset"@en ;
+    dcat:downloadURL <https://example.org/download/dataset.csv> ;
+    prov:wasGeneratedBy base:ECSAByDoubleLayerCapacitance,
+        base:LinearSweepVoltammetry,
+        base:PolarizationCurve .
+
+base:NormalizationBasis a owl:Class ;
+    rdfs:label "Normalization Basis"@en .
+
+base:RHE a base:ReferenceElectrode ;
+    rdfs:label "RHE"@en .
+
+base:ElectrochemicalWorkstation a base:Instrument ;
+    skos:prefLabel "Electrochemical Workstation"@en .
+
+base:ReferenceElectrode a owl:Class ;
+    rdfs:label "Reference Electrode"@en .
+
+base:ScanRate a base:Parameter ;
+    skos:prefLabel "Scan Rate"@en ;
+    base:hasQuantityValue [ a qudt:QuantityValue ;
+            qudt:quantityKind quantitykind:Frequency ;
+            qudt:unit unit:MilliV-PER-SEC ] .
+
+base:Measurement a owl:Class ;
+    rdfs:subClassOf base:Process .
+
+base:DataPoint a owl:Class ;
+    rdfs:subClassOf prov:Entity .
+
+base:Property a owl:Class .
+
+base:Parameter a owl:Class .
+
+[] a base:DataPoint ;
+    base:hasQuantityValue [ a qudt:QuantityValue ;
+            qudt:quantityKind quantitykind:ElectricPotential ;
+            qudt:unit unit:MilliV ] ;
+    base:ofProperty base:Overpotential .
+
+[] a base:DataPoint ;
+    base:hasQuantityValue [ a qudt:QuantityValue ;
+            qudt:quantityKind quantitykind:AreaPerMass ;
+            qudt:unit unit:M2-PER-GM ] ;
+    base:normalizedTo base:CatalystMass ;
+    base:ofProperty base:ElectrochemicallyActiveSurfaceArea .
+
+[] a base:DataPoint ;
+    base:hasQuantityValue [ a qudt:QuantityValue ;
+            qudt:quantityKind quantitykind:Capacitance ;
+            qudt:unit unit:FARAD-PER-CentiM2 ] ;
+    base:ofProperty base:DoubleLayerCapacitance .
+

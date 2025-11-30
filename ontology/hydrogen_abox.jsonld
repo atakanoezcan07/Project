@@ -1,0 +1,1368 @@
+[
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#Agent",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/ns/prov#Agent"
+      }
+    ]
+  },
+  {
+    "@id": "_:N31b6dd47bf864dfa9a33a291d3d6db45",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#DataPoint"
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#hasQuantityValue": [
+      {
+        "@id": "_:Nd09924a0139f41b0ab71e6c872f06906"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#ofProperty": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#DoubleLayerCapacitance"
+      }
+    ]
+  },
+  {
+    "@id": "_:Nd09924a0139f41b0ab71e6c872f06906",
+    "@type": [
+      "http://qudt.org/schema/qudt/QuantityValue"
+    ],
+    "http://qudt.org/schema/qudt/quantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/Capacitance"
+      }
+    ],
+    "http://qudt.org/schema/qudt/unit": [
+      {
+        "@id": "http://qudt.org/vocab/unit/FARAD-PER-CentiM2"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#ElectrolyteType",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#Parameter"
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Electrolyte Type"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#hasQuantityValue": [
+      {
+        "@id": "_:N22cb99baab9e4f339656bd5ad0a4a1ce"
+      }
+    ]
+  },
+  {
+    "@id": "_:N22cb99baab9e4f339656bd5ad0a4a1ce",
+    "@type": [
+      "http://qudt.org/schema/qudt/QuantityValue"
+    ],
+    "http://qudt.org/schema/qudt/unit": [
+      {
+        "@id": "http://qudt.org/vocab/unit/UNITLESS"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#ofProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#DataPoint"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "ofProperty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#Property"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#fromMeasurement",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#DataPoint"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "fromMeasurement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#Measurement"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#ElectrochemicallyActiveSurfaceArea",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#Property"
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Electrochemically Active Surface Area"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#hasQuantityValue": [
+      {
+        "@id": "_:N9eee46ddc1134f6bbc04e82d3eb826b1"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#normalizedTo": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#CatalystMass"
+      }
+    ]
+  },
+  {
+    "@id": "_:N9eee46ddc1134f6bbc04e82d3eb826b1",
+    "@type": [
+      "http://qudt.org/schema/qudt/QuantityValue"
+    ],
+    "http://qudt.org/schema/qudt/quantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/AreaPerMass"
+      }
+    ],
+    "http://qudt.org/schema/qudt/unit": [
+      {
+        "@id": "http://qudt.org/vocab/unit/M2-PER-GM"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#hasProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "hasProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#OnsetPotential",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#Property"
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Onset Potential"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#hasQuantityValue": [
+      {
+        "@id": "_:Neb1c1c804c084b8da52ad31dbdb7a056"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#referenceElectrode": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#RHE"
+      }
+    ]
+  },
+  {
+    "@id": "_:Neb1c1c804c084b8da52ad31dbdb7a056",
+    "@type": [
+      "http://qudt.org/schema/qudt/QuantityValue"
+    ],
+    "http://qudt.org/schema/qudt/quantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/ElectricPotential"
+      }
+    ],
+    "http://qudt.org/schema/qudt/unit": [
+      {
+        "@id": "http://qudt.org/vocab/unit/MilliV"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#NormalizationBasis",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Normalization Basis"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#Overpotential",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#Property"
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Overpotential"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#hasQuantityValue": [
+      {
+        "@id": "_:N32355b70307e4bc98534304756286fa9"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#referenceElectrode": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#RHE"
+      }
+    ]
+  },
+  {
+    "@id": "_:N32355b70307e4bc98534304756286fa9",
+    "@type": [
+      "http://qudt.org/schema/qudt/QuantityValue"
+    ],
+    "http://qudt.org/schema/qudt/quantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/ElectricPotential"
+      }
+    ],
+    "http://qudt.org/schema/qudt/unit": [
+      {
+        "@id": "http://qudt.org/vocab/unit/MilliV"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#atCurrentDensity",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#DataPoint"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "atCurrentDensity"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://qudt.org/schema/qudt/QuantityValue"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#Property",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#isPartOf",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "isPartOf"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#hasPart"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#Parameter",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#measures",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "measures"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#hasQuantityValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "hasQuantityValue"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#Manufacturing",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#Process"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#LinearSweepVoltammetry",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#Measurement"
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Linear Sweep Voltammetry"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#hasOutputData": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#ExperimentDataset"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#hasParameter": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#ScanRate"
+      },
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#PotentialWindow"
+      },
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#ReferenceScale"
+      },
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#ElectrolyteType"
+      },
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#ElectrolyteConcentration"
+      },
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#RotationRate"
+      },
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#IRCompensationFraction"
+      },
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#Temperature"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#measures": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#CurrentDensity"
+      },
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#TafelSlope"
+      },
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#Overpotential"
+      },
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#OnsetPotential"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#usesInstrument": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#ElectrochemicalWorkstation"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#hasOutputMaterial",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "hasOutputMaterial"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "http://www.w3.org/ns/prov#wasGeneratedBy"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#hasIdentifier",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "hasIdentifier"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Literal"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#RotationRate",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#Parameter"
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Rotation Rate"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#hasQuantityValue": [
+      {
+        "@id": "_:N2bd5a0b430184fe7bc6087b665461f0a"
+      }
+    ]
+  },
+  {
+    "@id": "_:N2bd5a0b430184fe7bc6087b665461f0a",
+    "@type": [
+      "http://qudt.org/schema/qudt/QuantityValue"
+    ],
+    "http://qudt.org/schema/qudt/quantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/Frequency"
+      }
+    ],
+    "http://qudt.org/schema/qudt/unit": [
+      {
+        "@id": "http://qudt.org/vocab/unit/REV-PER-MIN"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#hasInputData",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "hasInputData"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "http://www.w3.org/ns/prov#used"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#Data",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/ns/prov#Entity"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#GeometricArea",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#NormalizationBasis"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Geometric Area"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#normalizedTo",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "normalizedTo"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#NormalizationBasis"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#IRCompensationFraction",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#Parameter"
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "IRCompensation Fraction"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#hasQuantityValue": [
+      {
+        "@id": "_:Nf436a80fdd6f4438ada532ccaa1221a9"
+      }
+    ]
+  },
+  {
+    "@id": "_:Nf436a80fdd6f4438ada532ccaa1221a9",
+    "@type": [
+      "http://qudt.org/schema/qudt/QuantityValue"
+    ],
+    "http://qudt.org/schema/qudt/quantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/Dimensionless"
+      }
+    ],
+    "http://qudt.org/schema/qudt/unit": [
+      {
+        "@id": "http://qudt.org/vocab/unit/PERCENT"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#ReferenceScale",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#Parameter"
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Reference Scale"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#hasQuantityValue": [
+      {
+        "@id": "_:Nd6832fb9d2db45d4a36abfb47043e28f"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#referenceElectrode": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#RHE"
+      }
+    ]
+  },
+  {
+    "@id": "_:Nd6832fb9d2db45d4a36abfb47043e28f",
+    "@type": [
+      "http://qudt.org/schema/qudt/QuantityValue"
+    ],
+    "http://qudt.org/schema/qudt/unit": [
+      {
+        "@id": "http://qudt.org/vocab/unit/UNITLESS"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#SHE",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#ReferenceElectrode"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "SHE"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#ElectrochemicalWorkstation",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#Instrument"
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Electrochemical Workstation"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#hasSubProcess",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "hasSubProcess"
+      }
+    ]
+  },
+  {
+    "@id": "_:N5fb3446dd06a4865a938b4094ad124bf",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#DataPoint"
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#hasQuantityValue": [
+      {
+        "@id": "_:N53ad374ca8b7406490a2ce5570005bc2"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#normalizedTo": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#CatalystMass"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#ofProperty": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#ElectrochemicallyActiveSurfaceArea"
+      }
+    ]
+  },
+  {
+    "@id": "_:N53ad374ca8b7406490a2ce5570005bc2",
+    "@type": [
+      "http://qudt.org/schema/qudt/QuantityValue"
+    ],
+    "http://qudt.org/schema/qudt/quantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/AreaPerMass"
+      }
+    ],
+    "http://qudt.org/schema/qudt/unit": [
+      {
+        "@id": "http://qudt.org/vocab/unit/M2-PER-GM"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#ReferenceElectrode",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Reference Electrode"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#ECSAByDoubleLayerCapacitance",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#Measurement"
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "ECSABy Double Layer Capacitance"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#hasOutputData": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#ExperimentDataset"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#hasParameter": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#ScanRate"
+      },
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#PotentialWindow"
+      },
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#ReferenceScale"
+      },
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#ElectrolyteType"
+      },
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#ElectrolyteConcentration"
+      },
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#Temperature"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#measures": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#DoubleLayerCapacitance"
+      },
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#ElectrochemicallyActiveSurfaceArea"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#usesInstrument": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#ElectrochemicalWorkstation"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#ElectrochemicalImpedanceSpectroscopy",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#Measurement"
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Electrochemical Impedance Spectroscopy"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#hasParameter": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#ScanRate"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#measures": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#CurrentDensity"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#usesInstrument": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#ElectrochemicalWorkstation"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#hasParameter",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "hasParameter"
+      }
+    ]
+  },
+  {
+    "@id": "_:N97ea5792eb854e128318bbd6e83e81be",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#DataPoint"
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#hasQuantityValue": [
+      {
+        "@id": "_:N09c059174caa4447ac7bcaa70a18ccfb"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#ofProperty": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#Overpotential"
+      }
+    ]
+  },
+  {
+    "@id": "_:N09c059174caa4447ac7bcaa70a18ccfb",
+    "@type": [
+      "http://qudt.org/schema/qudt/QuantityValue"
+    ],
+    "http://qudt.org/schema/qudt/quantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/ElectricPotential"
+      }
+    ],
+    "http://qudt.org/schema/qudt/unit": [
+      {
+        "@id": "http://qudt.org/vocab/unit/MilliV"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#CurrentDensity",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#Property"
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Current Density"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#hasQuantityValue": [
+      {
+        "@id": "_:N46606ed556a64a3fbbcd466baeb4af49"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#normalizedTo": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#GeometricArea"
+      }
+    ]
+  },
+  {
+    "@id": "_:N46606ed556a64a3fbbcd466baeb4af49",
+    "@type": [
+      "http://qudt.org/schema/qudt/QuantityValue"
+    ],
+    "http://qudt.org/schema/qudt/quantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/ElectricCurrentDensity"
+      }
+    ],
+    "http://qudt.org/schema/qudt/unit": [
+      {
+        "@id": "http://qudt.org/vocab/unit/MilliA-PER-CentiM2"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#AgAgCl",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#ReferenceElectrode"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Ag/AgCl"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#Unit",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#ElectrolyteConcentration",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#Parameter"
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Electrolyte Concentration"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#hasQuantityValue": [
+      {
+        "@id": "_:Nd6bbf42f496c4f0aad5484128a221ca8"
+      }
+    ]
+  },
+  {
+    "@id": "_:Nd6bbf42f496c4f0aad5484128a221ca8",
+    "@type": [
+      "http://qudt.org/schema/qudt/QuantityValue"
+    ],
+    "http://qudt.org/schema/qudt/numericValue": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#double",
+        "@value": 0.5
+      }
+    ],
+    "http://qudt.org/schema/qudt/quantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/AmountOfSubstanceConcentration"
+      }
+    ],
+    "http://qudt.org/schema/qudt/unit": [
+      {
+        "@id": "http://qudt.org/vocab/unit/MOL-PER-L"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#Process",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/ns/prov#Activity"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#Instrument",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/ns/prov#Entity"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#ExperimentDataset",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#Data"
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@value": "Electrochemistry Research Group"
+      }
+    ],
+    "http://purl.org/dc/terms/format": [
+      {
+        "@value": "CSV"
+      }
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2025-11-24"
+      }
+    ],
+    "http://purl.org/dc/terms/license": [
+      {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Hydrogen Experiment Dataset"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Experiment Dataset"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://example.org/download/dataset.csv"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasGeneratedBy": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#LinearSweepVoltammetry"
+      },
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#ECSAByDoubleLayerCapacitance"
+      },
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#PolarizationCurve"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#PolarizationCurve",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#Measurement"
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Polarization Curve"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#hasOutputData": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#ExperimentDataset"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#hasParameter": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#ScanRate"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#measures": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#CurrentDensity"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#usesInstrument": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#ElectrochemicalWorkstation"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#PotentialWindow",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#Parameter"
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Potential Window"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#hasQuantityValue": [
+      {
+        "@id": "_:Ne6556600973c4865985a1c5be2c8921f"
+      }
+    ]
+  },
+  {
+    "@id": "_:Ne6556600973c4865985a1c5be2c8921f",
+    "@type": [
+      "http://qudt.org/schema/qudt/QuantityValue"
+    ],
+    "http://qudt.org/schema/qudt/quantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/ElectricPotential"
+      }
+    ],
+    "http://qudt.org/schema/qudt/unit": [
+      {
+        "@id": "http://qudt.org/vocab/unit/V"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#Matter",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#ScanRate",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#Parameter"
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Scan Rate"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#hasQuantityValue": [
+      {
+        "@id": "_:N55c0441f874d4f5f9221b523fe457df7"
+      }
+    ]
+  },
+  {
+    "@id": "_:N55c0441f874d4f5f9221b523fe457df7",
+    "@type": [
+      "http://qudt.org/schema/qudt/QuantityValue"
+    ],
+    "http://qudt.org/schema/qudt/quantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/Frequency"
+      }
+    ],
+    "http://qudt.org/schema/qudt/unit": [
+      {
+        "@id": "http://qudt.org/vocab/unit/MilliV-PER-SEC"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#Temperature",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#Parameter"
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Temperature"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#hasQuantityValue": [
+      {
+        "@id": "_:Nc3b6193077294026b9e06757984dc0f1"
+      }
+    ]
+  },
+  {
+    "@id": "_:Nc3b6193077294026b9e06757984dc0f1",
+    "@type": [
+      "http://qudt.org/schema/qudt/QuantityValue"
+    ],
+    "http://qudt.org/schema/qudt/numericValue": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#double",
+        "@value": 298.15
+      }
+    ],
+    "http://qudt.org/schema/qudt/quantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/ThermodynamicTemperature"
+      }
+    ],
+    "http://qudt.org/schema/qudt/unit": [
+      {
+        "@id": "http://qudt.org/vocab/unit/K"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#Metadata",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#isSubProcessOf",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "isSubProcessOf"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#hasSubProcess"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#Measurement",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#Process"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#hasOutputData",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "hasOutputData"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "http://www.w3.org/ns/prov#wasGeneratedBy"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#hasInputMaterial",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "hasInputMaterial"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "http://www.w3.org/ns/prov#used"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#hasName",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "hasName"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Literal"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#TafelSlope",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#Property"
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Tafel Slope"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#hasQuantityValue": [
+      {
+        "@id": "_:Nb34101c35367413c9384a1b770154f82"
+      }
+    ]
+  },
+  {
+    "@id": "_:Nb34101c35367413c9384a1b770154f82",
+    "@type": [
+      "http://qudt.org/schema/qudt/QuantityValue"
+    ],
+    "http://qudt.org/schema/qudt/quantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/ElectricPotential"
+      }
+    ],
+    "http://qudt.org/schema/qudt/unit": [
+      {
+        "@id": "http://qudt.org/vocab/unit/MilliV"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#usesInstrument",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "usesInstrument"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#RHE",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#ReferenceElectrode"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "RHE"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#DoubleLayerCapacitance",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#Property"
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Double Layer Capacitance"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#hasQuantityValue": [
+      {
+        "@id": "_:N9d15cdb53a204d658640d78bdd5f3cf8"
+      }
+    ],
+    "https://w3id.org/h2kg/hydrogen-ontology#normalizedTo": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#GeometricArea"
+      }
+    ]
+  },
+  {
+    "@id": "_:N9d15cdb53a204d658640d78bdd5f3cf8",
+    "@type": [
+      "http://qudt.org/schema/qudt/QuantityValue"
+    ],
+    "http://qudt.org/schema/qudt/quantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/Capacitance"
+      }
+    ],
+    "http://qudt.org/schema/qudt/unit": [
+      {
+        "@id": "http://qudt.org/vocab/unit/FARAD-PER-CentiM2"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#DataPoint",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/ns/prov#Entity"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#CatalystMass",
+    "@type": [
+      "https://w3id.org/h2kg/hydrogen-ontology#NormalizationBasis"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Catalyst Mass"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#influences",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "influences"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#hasPart",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "hasPart"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology#referenceElectrode",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "referenceElectrode"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/h2kg/hydrogen-ontology#ReferenceElectrode"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/h2kg/hydrogen-ontology",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Ontology"
+    ],
+    "http://www.w3.org/2002/07/owl#versionInfo": [
+      {
+        "@value": "Generated on 2025-11-24 10:19:15"
+      }
+    ]
+  }
+]

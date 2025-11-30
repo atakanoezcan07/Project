@@ -1,0 +1,9 @@
+param_id,param_label,numeric_value,quantity_kind,unit
+https://w3id.org/h2kg/hydrogen-ontology#ElectrolyteType,Electrolyte Type,,,http://qudt.org/vocab/unit/UNITLESS
+https://w3id.org/h2kg/hydrogen-ontology#RotationRate,Rotation Rate,,http://qudt.org/vocab/quantitykind/Frequency,http://qudt.org/vocab/unit/REV-PER-MIN
+https://w3id.org/h2kg/hydrogen-ontology#IRCompensationFraction,IRCompensation Fraction,,http://qudt.org/vocab/quantitykind/Dimensionless,http://qudt.org/vocab/unit/PERCENT
+https://w3id.org/h2kg/hydrogen-ontology#ReferenceScale,Reference Scale,,,http://qudt.org/vocab/unit/UNITLESS
+https://w3id.org/h2kg/hydrogen-ontology#ElectrolyteConcentration,Electrolyte Concentration,0.5,http://qudt.org/vocab/quantitykind/AmountOfSubstanceConcentration,http://qudt.org/vocab/unit/MOL-PER-L
+https://w3id.org/h2kg/hydrogen-ontology#PotentialWindow,Potential Window,,http://qudt.org/vocab/quantitykind/ElectricPotential,http://qudt.org/vocab/unit/V
+https://w3id.org/h2kg/hydrogen-ontology#ScanRate,Scan Rate,,http://qudt.org/vocab/quantitykind/Frequency,http://qudt.org/vocab/unit/MilliV-PER-SEC
+https://w3id.org/h2kg/hydrogen-ontology#Temperature,Temperature,298.15,http://qudt.org/vocab/quantitykind/ThermodynamicTemperature,http://qudt.org/vocab/unit/K

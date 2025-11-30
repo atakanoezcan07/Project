@@ -1,0 +1,2 @@
+catalyst_id,catalyst_name,support_base,doping_element,doping_level_at_percent,ir_particle_size_nm,ir_dispersion_descriptor,overpotential_mV,ecsa_cm2_per_mgIr
+cat_ir_nb_tio2_5,Ir/Nb-TiO2 (5 at.%),TiO2,Nb,5.0,2.0,high,,
