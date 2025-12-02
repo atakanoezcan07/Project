@@ -1,0 +1,25 @@
+measurement_id,measurement_label,role,entity_id,entity_label
+https://w3id.org/h2kg/hydrogen-ontology#LinearSweepVoltammetry,Linear Sweep Voltammetry,parameter,https://w3id.org/h2kg/hydrogen-ontology#ScanRate,Scan Rate
+https://w3id.org/h2kg/hydrogen-ontology#LinearSweepVoltammetry,Linear Sweep Voltammetry,parameter,https://w3id.org/h2kg/hydrogen-ontology#PotentialWindow,Potential Window
+https://w3id.org/h2kg/hydrogen-ontology#LinearSweepVoltammetry,Linear Sweep Voltammetry,parameter,https://w3id.org/h2kg/hydrogen-ontology#ReferenceScale,Reference Scale
+https://w3id.org/h2kg/hydrogen-ontology#LinearSweepVoltammetry,Linear Sweep Voltammetry,parameter,https://w3id.org/h2kg/hydrogen-ontology#ElectrolyteType,Electrolyte Type
+https://w3id.org/h2kg/hydrogen-ontology#LinearSweepVoltammetry,Linear Sweep Voltammetry,parameter,https://w3id.org/h2kg/hydrogen-ontology#ElectrolyteConcentration,Electrolyte Concentration
+https://w3id.org/h2kg/hydrogen-ontology#LinearSweepVoltammetry,Linear Sweep Voltammetry,parameter,https://w3id.org/h2kg/hydrogen-ontology#RotationRate,Rotation Rate
+https://w3id.org/h2kg/hydrogen-ontology#LinearSweepVoltammetry,Linear Sweep Voltammetry,parameter,https://w3id.org/h2kg/hydrogen-ontology#IRCompensationFraction,IRCompensation Fraction
+https://w3id.org/h2kg/hydrogen-ontology#LinearSweepVoltammetry,Linear Sweep Voltammetry,parameter,https://w3id.org/h2kg/hydrogen-ontology#Temperature,Temperature
+https://w3id.org/h2kg/hydrogen-ontology#LinearSweepVoltammetry,Linear Sweep Voltammetry,property,https://w3id.org/h2kg/hydrogen-ontology#CurrentDensity,Current Density
+https://w3id.org/h2kg/hydrogen-ontology#LinearSweepVoltammetry,Linear Sweep Voltammetry,property,https://w3id.org/h2kg/hydrogen-ontology#TafelSlope,Tafel Slope
+https://w3id.org/h2kg/hydrogen-ontology#LinearSweepVoltammetry,Linear Sweep Voltammetry,property,https://w3id.org/h2kg/hydrogen-ontology#Overpotential,Overpotential
+https://w3id.org/h2kg/hydrogen-ontology#LinearSweepVoltammetry,Linear Sweep Voltammetry,property,https://w3id.org/h2kg/hydrogen-ontology#OnsetPotential,Onset Potential
+https://w3id.org/h2kg/hydrogen-ontology#ECSAByDoubleLayerCapacitance,ECSABy Double Layer Capacitance,parameter,https://w3id.org/h2kg/hydrogen-ontology#ScanRate,Scan Rate
+https://w3id.org/h2kg/hydrogen-ontology#ECSAByDoubleLayerCapacitance,ECSABy Double Layer Capacitance,parameter,https://w3id.org/h2kg/hydrogen-ontology#PotentialWindow,Potential Window
+https://w3id.org/h2kg/hydrogen-ontology#ECSAByDoubleLayerCapacitance,ECSABy Double Layer Capacitance,parameter,https://w3id.org/h2kg/hydrogen-ontology#ReferenceScale,Reference Scale
+https://w3id.org/h2kg/hydrogen-ontology#ECSAByDoubleLayerCapacitance,ECSABy Double Layer Capacitance,parameter,https://w3id.org/h2kg/hydrogen-ontology#ElectrolyteType,Electrolyte Type
+https://w3id.org/h2kg/hydrogen-ontology#ECSAByDoubleLayerCapacitance,ECSABy Double Layer Capacitance,parameter,https://w3id.org/h2kg/hydrogen-ontology#ElectrolyteConcentration,Electrolyte Concentration
+https://w3id.org/h2kg/hydrogen-ontology#ECSAByDoubleLayerCapacitance,ECSABy Double Layer Capacitance,parameter,https://w3id.org/h2kg/hydrogen-ontology#Temperature,Temperature
+https://w3id.org/h2kg/hydrogen-ontology#ECSAByDoubleLayerCapacitance,ECSABy Double Layer Capacitance,property,https://w3id.org/h2kg/hydrogen-ontology#DoubleLayerCapacitance,Double Layer Capacitance
+https://w3id.org/h2kg/hydrogen-ontology#ECSAByDoubleLayerCapacitance,ECSABy Double Layer Capacitance,property,https://w3id.org/h2kg/hydrogen-ontology#ElectrochemicallyActiveSurfaceArea,Electrochemically Active Surface Area
+https://w3id.org/h2kg/hydrogen-ontology#ElectrochemicalImpedanceSpectroscopy,Electrochemical Impedance Spectroscopy,parameter,https://w3id.org/h2kg/hydrogen-ontology#ScanRate,Scan Rate
+https://w3id.org/h2kg/hydrogen-ontology#ElectrochemicalImpedanceSpectroscopy,Electrochemical Impedance Spectroscopy,property,https://w3id.org/h2kg/hydrogen-ontology#CurrentDensity,Current Density
+https://w3id.org/h2kg/hydrogen-ontology#PolarizationCurve,Polarization Curve,parameter,https://w3id.org/h2kg/hydrogen-ontology#ScanRate,Scan Rate
+https://w3id.org/h2kg/hydrogen-ontology#PolarizationCurve,Polarization Curve,property,https://w3id.org/h2kg/hydrogen-ontology#CurrentDensity,Current Density

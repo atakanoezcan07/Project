@@ -14,7 +14,21 @@ def load_jsonld(path: Path):
 
 def first(node, pred):
     vals = node.get(pred, [])
+    # if JSON-LD is compacted as a dict, normalize to list
+    if isinstance(vals, dict):
+        vals = [vals]
     return vals[0] if vals else None
+
+def get_ids(node, pred):
+    """Return list of @id values for given predicate."""
+    vals = node.get(pred, [])
+    if isinstance(vals, dict):
+        vals = [vals]
+    ids = []
+    for v in vals:
+        if isinstance(v, dict) and "@id" in v:
+            ids.append(v["@id"])
+    return ids
 
 def main():
     ontology_path = Path("ontology/hydrogen_abox.jsonld")
@@ -54,6 +68,7 @@ def main():
         })
 
     df_params = pd.DataFrame(param_rows)
+    Path("data").mkdir(exist_ok=True)
     df_params.to_csv("data/ontology_parameters.csv", index=False)
     print("Saved parameter table to data/ontology_parameters.csv")
 
@@ -101,7 +116,51 @@ def main():
     df_dp.to_csv("data/ontology_datapoints.csv", index=False)
     print("Saved datapoints table to data/ontology_datapoints.csv")
 
+    # ---------- MEASUREMENT SCHEMA TABLE ----------
+    meas_rows = []
+    for n in nodes:
+        # we want individuals of type h2:Measurement (not the owl:Class)
+        if H2 + "Measurement" not in n.get("@type", []):
+            continue
+
+        meas_id = n["@id"]
+        meas_label_node = first(n, SKOS + "prefLabel")
+        meas_label = meas_label_node.get("@value") if meas_label_node else meas_id.split("#")[-1]
+
+        # parameters used by this measurement type
+        param_ids = get_ids(n, H2 + "hasParameter")
+        for pid in param_ids:
+            pnode = by_id.get(pid)
+            plabel_node = first(pnode, SKOS + "prefLabel") if pnode else None
+            plabel = plabel_node.get("@value") if plabel_node else pid.split("#")[-1]
+            meas_rows.append({
+                "measurement_id": meas_id,
+                "measurement_label": meas_label,
+                "role": "parameter",
+                "entity_id": pid,
+                "entity_label": plabel,
+            })
+
+        # properties measured by this measurement type
+        prop_ids = get_ids(n, H2 + "measures")
+        for prid in prop_ids:
+            pnode = by_id.get(prid)
+            plabel_node = first(pnode, SKOS + "prefLabel") if pnode else None
+            plabel = plabel_node.get("@value") if plabel_node else prid.split("#")[-1]
+            meas_rows.append({
+                "measurement_id": meas_id,
+                "measurement_label": meas_label,
+                "role": "property",
+                "entity_id": prid,
+                "entity_label": plabel,
+            })
+
+    df_meas = pd.DataFrame(meas_rows)
+    df_meas.to_csv("data/ontology_measurement_schema.csv", index=False)
+    print("Saved measurement schema to data/ontology_measurement_schema.csv")
+
 
 if __name__ == "__main__":
     Path("data").mkdir(exist_ok=True)
     main()
+

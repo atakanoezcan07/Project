@@ -1,2 +1,6 @@
-catalyst_id,catalyst_name,support_base,doping_element,doping_level_at_percent,ir_particle_size_nm,ir_dispersion_descriptor,overpotential_mV,ecsa_cm2_per_mgIr
-cat_ir_nb_tio2_5,Ir/Nb-TiO2 (5 at.%),TiO2,Nb,5.0,2.0,high,,
+MeasurementID,MeasurementType,MeasurementOntologyID,param__AC_Amplitude,param__DC_Bias_Potential,param__Electrolyte_Concentration,param__Electrolyte_Type,param__Frequency_Range_max,param__Frequency_Range_min,param__H_Electrode_State,param__IRCompensation_Fraction,param__Potential_Window,param__Reference_Scale,param__Rotation_Rate,param__Scan_Rate,param__Temperature
+ECSA,ECSABy Double Layer Capacitance,,,,0.5,H2SO4,,,unknown,,1.2,RHE,,1.0,298
+EIS,Electrochemical Impedance Spectroscopy,,1.0,2.0,0.5,H2SO4,2.0,1.0,,,,RHE,,,298
+ECSA,ECSABy Double Layer Capacitance,https://w3id.org/h2kg/hydrogen-ontology#ECSAByDoubleLayerCapacitance,,,0.5,H2SO4,,,state1,,5.0,RHE,,2.0,298
+LSV,Linear Sweep Voltammetry,https://w3id.org/h2kg/hydrogen-ontology#LinearSweepVoltammetry,,,0.5,H2SO4,,,,0.1,4.0,RHE,1.0,2.0,298
+EIS,Electrochemical Impedance Spectroscopy,https://w3id.org/h2kg/hydrogen-ontology#ElectrochemicalImpedanceSpectroscopy,1,9,0.5,H2SO4,3,2,,,,RHE,,,298
